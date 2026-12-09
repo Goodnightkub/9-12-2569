@@ -4,10 +4,10 @@
   --font-sarabun: "Sarabun", sans-serif;
 
   /* สีประจำร้าน เปลี่ยนทั้งชุดได้จากหน้า "ห้องผสมสี" */
-  --color-brand-50: #fff7ed;
-  --color-brand-100: #ffedd5;
-  --color-brand-200: #fed7aa;
-  --color-brand-600: #ea580c;
-  --color-brand-700: #c2410c;
-  --color-brand-800: #9a3412;
+  --color-brand-50: #fff7fa;
+  --color-brand-100: #ffe8f0;
+  --color-brand-200: #f6cddd;
+  --color-brand-600: #c13d6b;
+  --color-brand-700: #a9325b;
+  --color-brand-800: #832547;
 }

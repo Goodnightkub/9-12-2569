@@ -8,4 +8,5 @@ export const menu = [
   { name: "ข้าวผัดรวมมิตร", price: 60, img: "friedrice.png" },
   { name: "ส้มตำไทย", price: 45, img: "somtam.png" },
   { name: "ชาไทยเย็น", price: 35, img: "thaitea.png" },
+  { name: "โค้กน้ำแข็ง", price: 25, img: "coke.svg" },
 ];
